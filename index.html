@@ -3,13 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="The World Script Awards — celebrating the art of storytelling and screenwriters from around the world.">
+<meta name="description" content="The World Script Awards — an international screenwriting competition celebrating original storytelling and creative voices.">
 <title>The World Script Awards | The Art of Storytelling</title>
 <style>
 :root{--bg:#090909;--panel:#121212;--gold:#c7a66a;--gold2:#e1c58f;--cream:#f4efe5;--muted:#aaa39a;--line:rgba(199,166,106,.25)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif;line-height:1.6}a{color:inherit;text-decoration:none}.sans{font-family:Arial,Helvetica,sans-serif}.wrap{width:min(1160px,90%);margin:auto}.topbar{position:sticky;top:0;z-index:5;background:rgba(9,9,9,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font-size:15px;letter-spacing:.18em;color:var(--gold2);font-weight:bold}.brand small{display:block;font:9px Arial,sans-serif;letter-spacing:.28em;color:var(--muted);margin-top:3px}.links{display:flex;gap:22px;align-items:center;font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#ddd}.links a:hover{color:var(--gold2)}.lang button{background:none;border:1px solid var(--line);color:var(--gold2);padding:8px 10px;cursor:pointer;font:11px Arial}.lang button.active{background:var(--gold);color:#111}.hero{min-height:680px;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(0,0,0,.52),rgba(0,0,0,.86)),url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=2000&q=85') center/cover}.hero:after{content:"";position:absolute;inset:18px;border:1px solid rgba(199,166,106,.24);pointer-events:none}.hero-inner{position:relative;z-index:1;padding:90px 20px;max-width:900px}.eyebrow{font:11px Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:var(--gold2)}h1{font-size:clamp(42px,8vw,92px);line-height:1.02;letter-spacing:.04em;font-weight:normal;margin:24px 0 18px}.hero p{font-size:clamp(16px,2vw,20px);color:#ddd;max-width:650px;margin:0 auto 34px}.button{display:inline-block;border:1px solid var(--gold);padding:13px 22px;color:var(--gold2);font:11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;transition:.2s}.button:hover{background:var(--gold);color:#090909}.button.fill{background:var(--gold);color:#090909}.section{padding:92px 0;border-bottom:1px solid rgba(255,255,255,.07)}.section-head{text-align:center;max-width:720px;margin:0 auto 48px}.kicker{font:10px Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}h2{font-size:clamp(30px,4vw,48px);font-weight:normal;line-height:1.12;margin:12px 0 16px}.section-head p,.intro{color:var(--muted);font-size:17px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#171614,#0e0e0e);border:1px solid var(--line);padding:28px;min-height:190px}.card .num{font:11px Arial;color:var(--gold);letter-spacing:.2em}.card h3{font-size:22px;font-weight:normal;margin:14px 0 8px}.card p{font:14px/1.7 Arial,sans-serif;color:var(--muted);margin:0}.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.quote{font-size:clamp(25px,3vw,39px);line-height:1.3;color:var(--gold2)}.feature{border-left:1px solid var(--gold);padding-left:28px}.feature p{color:var(--muted)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{padding:24px 0;border-top:1px solid var(--gold)}.step strong{font:11px Arial;letter-spacing:.2em;color:var(--gold)}.step h3{font-weight:normal;font-size:21px}.step p{font:14px Arial;color:var(--muted)}.cta{text-align:center;background:radial-gradient(ellipse at center,#282116 0,#111 50%,#090909 80%);padding:85px 20px}.footer{padding:38px 0;color:var(--muted);font:11px Arial,sans-serif;letter-spacing:.08em}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.gold{color:var(--gold2)}[data-lang="it"]{display:none}.italian [data-lang="en"]{display:none}.italian [data-lang="it"]{display:initial}.italian .links [data-lang="it"]{display:inline}.italian .links [data-lang="en"]{display:none}
-@media(max-width:850px){.links{display:none}.grid{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr;gap:28px}.steps{grid-template-columns:1fr}.hero{min-height:590px}}
-@media(max-width:560px){.grid{grid-template-columns:1fr}.nav{min-height:66px}.brand{font-size:12px}.hero:after{inset:10px}.section{padding:68px 0}}
+
+.archive-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:20px;align-items:start}.archive-list{padding:30px}.archive-note{font:13px/1.6 Arial,sans-serif;color:var(--muted);margin:12px 0 22px}.selection-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 22px}.selection-list li{display:flex;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid rgba(199,166,106,.16);font:13px Arial,sans-serif;min-width:0}.selection-category{margin-top:30px}.selection-category h3{font-size:19px;font-weight:normal;color:var(--gold2);margin:0 0 2px}.category-it{font:11px Arial,sans-serif;color:var(--muted);margin-bottom:10px}.entry-content{display:flex;flex-direction:column;gap:3px;min-width:0}.entry-title{color:#e7dfd1;overflow-wrap:anywhere}.entry-meta{font:10px/1.5 Arial,sans-serif;color:var(--muted);overflow-wrap:anywhere}.entry-number{color:var(--gold);font-size:11px;letter-spacing:.08em;min-width:22px}.entry-placeholder{color:#e7dfd1;overflow-wrap:anywhere}.wip{display:inline-block;margin:12px 0 16px;padding:8px 12px;border:1px solid var(--gold);color:var(--gold2);font:10px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}.winners-card p{font:14px/1.7 Arial,sans-serif;color:var(--muted)}.award-results{margin-top:20px}.award-results>div{padding:14px 0;border-top:1px solid rgba(199,166,106,.2)}.award-results strong{font:13px Arial,sans-serif;color:var(--gold2)}.award-results p{margin:5px 0}.jury-grid{grid-template-columns:repeat(3,1fr)}.jury-grid .card p{margin:5px 0}.jury-grid .translation{color:var(--muted)}.social-link{margin-top:24px}.social-link .button{margin:8px}.footer a:hover{color:var(--gold2)}
+
+@media(max-width:850px){.links{display:none}.grid{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr;gap:28px}.steps{grid-template-columns:1fr}.archive-grid{grid-template-columns:1fr}.jury-grid{grid-template-columns:1fr}.selection-list{grid-template-columns:1fr 1fr}.hero{min-height:590px}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.selection-list{grid-template-columns:1fr}.nav{min-height:66px}.brand{font-size:12px}.hero:after{inset:10px}.section{padding:68px 0}}
 </style>
 </head>
 <body>
@@ -19,6 +22,9 @@
 <a href="#about"><span data-lang="en">About</span><span data-lang="it">Chi siamo</span></a>
 <a href="#categories"><span data-lang="en">Categories</span><span data-lang="it">Categorie</span></a>
 <a href="#selection"><span data-lang="en">Selection</span><span data-lang="it">Selezione</span></a>
+<a href="#archive"><span data-lang="en">Archive</span><span data-lang="it">Archivio</span></a>
+<a href="#jury"><span data-lang="en">Jury</span><span data-lang="it">Giuria</span></a>
+<a href="#contact"><span data-lang="en">Contact</span><span data-lang="it">Contatti</span></a>
 <a href="#submit"><span data-lang="en">Submit</span><span data-lang="it">Partecipa</span></a>
 </nav>
 <div class="lang"><button id="enBtn" class="active" onclick="setLang('en')">🇬🇧 EN</button> <button id="itBtn" onclick="setLang('it')">🇮🇹 IT</button></div>
@@ -51,30 +57,134 @@
 <article class="card"><div class="num">02 / SHORT</div><h3>Best Short Screenplay</h3><p data-lang="en">Powerful storytelling in a short format.</p><p data-lang="it">La forza del racconto in un formato breve.</p></article>
 <article class="card"><div class="num">03 / TELEVISION</div><h3>Best TV / Series Pilot</h3><p data-lang="en">The first chapter of a world made for series.</p><p data-lang="it">Il primo capitolo di un universo seriale.</p></article>
 <article class="card"><div class="num">04 / ADAPTATION</div><h3>Best Adapted Screenplay</h3><p data-lang="en">A new cinematic vision of an existing work.</p><p data-lang="it">Una nuova visione cinematografica di un'opera esistente.</p></article>
-<article class="card"><div class="num">05 / FUTURE</div><h3>Future Script</h3><p data-lang="en">Ideas and concepts imagining the stories of tomorrow.</p><p data-lang="it">Idee e concept che immaginano le storie di domani.</p></article>
-<article class="card"><div class="num">06 / WSA</div><h3 class="gold">The World Script Awards</h3><p data-lang="en">Celebrating the art of storytelling.</p><p data-lang="it">Celebriamo l'arte di raccontare storie.</p></article>
 </div></div></section>
 
 <section class="section" id="selection"><div class="wrap">
-<div class="section-head"><div class="kicker" data-lang="en">Recognition</div><div class="kicker" data-lang="it">Riconoscimento</div>
-<h2 data-lang="en">Official Selection & Winners</h2><h2 data-lang="it">Selezione ufficiale e vincitori</h2>
-<p data-lang="en">Discover the writers and projects recognized by The World Script Awards.</p><p data-lang="it">Scopri gli autori e i progetti riconosciuti da The World Script Awards.</p></div>
-<div class="steps">
-<div class="step"><strong>01 — OFFICIAL SELECTION</strong><h3 data-lang="en">Selected voices</h3><h3 data-lang="it">Le voci selezionate</h3><p data-lang="en">A showcase of screenplays selected across our competition categories.</p><p data-lang="it">Una vetrina delle sceneggiature selezionate nelle diverse categorie.</p></div>
-<div class="step"><strong>02 — THE WRITERS</strong><h3 data-lang="en">Meet the storytellers</h3><h3 data-lang="it">Incontra gli autori</h3><p data-lang="en">Introducing the creative minds behind the scripts.</p><p data-lang="it">Presentiamo le menti creative dietro le sceneggiature.</p></div>
-<div class="step"><strong>03 — WINNERS</strong><h3 data-lang="en">The award recipients</h3><h3 data-lang="it">I premiati</h3><p data-lang="en">Celebrating outstanding screenwriting achievements.</p><p data-lang="it">Celebriamo i risultati più significativi nella scrittura per lo schermo.</p></div>
-</div>
-<p style="text-align:center;margin-top:35px;color:var(--muted);font:13px Arial" data-lang="en">Edition announcements and laurels will be published here.</p><p style="text-align:center;margin-top:35px;color:var(--muted);font:13px Arial" data-lang="it">Gli annunci delle edizioni e le lauree saranno pubblicati qui.</p>
+<div class="section-head"><div class="kicker" data-lang="en">Recognition</div><div class="kicker" data-lang="it">Riconoscimenti</div>
+<h2 data-lang="en">Official Selection &amp; Winners</h2><h2 data-lang="it">Selezioni ufficiali e vincitori</h2>
+<p data-lang="en">Discover the screenplays recognized by The World Script Awards.</p><p data-lang="it">Scopri le sceneggiature riconosciute da The World Script Awards.</p>
+<a class="button" href="#archive"><span data-lang="en">Explore the archive</span><span data-lang="it">Esplora l'archivio</span></a></div>
 </div></section>
+
+<section class="section" id="archive"><div class="wrap">
+<div class="section-head"><div class="kicker" data-lang="en">The archive</div><div class="kicker" data-lang="it">L'archivio</div>
+<h2 data-lang="en">First Edition — December 2026</h2><h2 data-lang="it">Prima edizione — Dicembre 2026</h2>
+<p data-lang="en">The official archive of the first edition of The World Script Awards.</p><p data-lang="it">L'archivio ufficiale della prima edizione di The World Script Awards.</p></div>
+<div class="archive-grid">
+<article class="card archive-list"><div class="kicker" data-lang="en">Official Selections</div><div class="kicker" data-lang="it">Selezioni ufficiali</div>
+<p class="archive-note" data-lang="en">64 screenplays officially selected across the four competition categories.</p><p class="archive-note" data-lang="it">64 sceneggiature selezionate ufficialmente nelle quattro categorie del concorso.</p>
+<section class="selection-category"><h3>Best Feature Screenplay</h3><div class="category-it">Miglior sceneggiatura — lungometraggio</div><ol class="selection-list">
+<li><span class="entry-number">01</span><span class="entry-content"><span class="entry-title">MR. POLO LOUNGE: A COMEDY, PART II</span><span class="entry-meta">Writer KEVIN MICHAEL Irvine · United States</span></span></li>
+<li><span class="entry-number">02</span><span class="entry-content"><span class="entry-title">MR. POLO LOUNGE: A COMEDY, PART I</span><span class="entry-meta">Writer KEVIN MICHAEL Irvine · United States</span></span></li>
+<li><span class="entry-number">03</span><span class="entry-content"><span class="entry-title">Home with a Past</span><span class="entry-meta">Writer Edward Etzkorn · United States</span></span></li>
+<li><span class="entry-number">04</span><span class="entry-content"><span class="entry-title">Black Dawn</span><span class="entry-meta">Writer John O&#x27;Connor · United States</span></span></li>
+<li><span class="entry-number">05</span><span class="entry-content"><span class="entry-title">ENYO</span><span class="entry-meta">Writer John O&#x27;Connor · United States</span></span></li>
+<li><span class="entry-number">06</span><span class="entry-content"><span class="entry-title">Killing It!</span><span class="entry-meta">Writers Elena Maria Manzini, Sonya Vai · United States</span></span></li>
+<li><span class="entry-number">07</span><span class="entry-content"><span class="entry-title">Forever</span><span class="entry-meta">Director Karim Kari · France</span></span></li>
+<li><span class="entry-number">08</span><span class="entry-content"><span class="entry-title">An Eye for an Artisan</span><span class="entry-meta">Director Guy Nicholls · United Kingdom</span></span></li>
+<li><span class="entry-number">09</span><span class="entry-content"><span class="entry-title">Crazy Horse</span><span class="entry-meta">Submitter Michele Iovine · Italy</span></span></li>
+<li><span class="entry-number">10</span><span class="entry-content"><span class="entry-title">Harmless The Script</span><span class="entry-meta">Writer Eric C. Player</span></span></li>
+<li><span class="entry-number">11</span><span class="entry-content"><span class="entry-title">The Last Tear of Man</span><span class="entry-meta">Writer J. H. Allely · Spain</span></span></li>
+<li><span class="entry-number">12</span><span class="entry-content"><span class="entry-title">Possessive</span><span class="entry-meta">Writer Isaac David Jeffrey · Australia</span></span></li>
+<li><span class="entry-number">13</span><span class="entry-content"><span class="entry-title">Out of Time</span><span class="entry-meta">Writer Joe Calabria · United States</span></span></li>
+<li><span class="entry-number">14</span><span class="entry-content"><span class="entry-title">Lupae</span><span class="entry-meta">Submitter Edris Caige · United States</span></span></li>
+<li><span class="entry-number">15</span><span class="entry-content"><span class="entry-title">MEMORY HUNTERS</span><span class="entry-meta">Writer CJ Knapp</span></span></li>
+<li><span class="entry-number">16</span><span class="entry-content"><span class="entry-title">INSIDE OUT</span><span class="entry-meta">Writer Jack Kearney · United States</span></span></li>
+<li><span class="entry-number">17</span><span class="entry-content"><span class="entry-title">Fractures In Time</span><span class="entry-meta">Submitter Lesley Ann Albiston · United Kingdom</span></span></li>
+<li><span class="entry-number">18</span><span class="entry-content"><span class="entry-title">Beyond the Gold Fields</span><span class="entry-meta">Writer Brian Jewell</span></span></li>
+<li><span class="entry-number">19</span><span class="entry-content"><span class="entry-title">Fields of Green</span><span class="entry-meta">Writer Brian Jewell</span></span></li>
+<li><span class="entry-number">20</span><span class="entry-content"><span class="entry-title">Hominids: The Other People</span><span class="entry-meta">Submitter Brian Jewell · Australia</span></span></li>
+<li><span class="entry-number">21</span><span class="entry-content"><span class="entry-title">Sleepy Jean</span><span class="entry-meta">Submitter Brian Jewell · Australia</span></span></li>
+<li><span class="entry-number">22</span><span class="entry-content"><span class="entry-title">Two Towels In Sorrento</span><span class="entry-meta">Writer Nicholas John Mandilas · Australia</span></span></li>
+<li><span class="entry-number">23</span><span class="entry-content"><span class="entry-title">Bouquet</span><span class="entry-meta">Writer Nicholas John Mandilas · Australia</span></span></li>
+<li><span class="entry-number">24</span><span class="entry-content"><span class="entry-title">Surviving Is The New Luxury</span><span class="entry-meta">Writer Nilson Bernardi Ferreira · Brazil</span></span></li>
+<li><span class="entry-number">25</span><span class="entry-content"><span class="entry-title">DOG SHOT</span><span class="entry-meta">Writer Jerome Pride · Australia</span></span></li>
+<li><span class="entry-number">26</span><span class="entry-content"><span class="entry-title">FEARLESS: THE LOST TEMPLE</span><span class="entry-meta">Writer Jacob Jamieson · United States</span></span></li>
+<li><span class="entry-number">27</span><span class="entry-content"><span class="entry-title">Feral Mountains</span><span class="entry-meta">Writer Terry Luke Podnar</span></span></li>
+<li><span class="entry-number">28</span><span class="entry-content"><span class="entry-title">Night of Desirable Objects</span><span class="entry-meta">Writer Merrick John Sequeira · United States</span></span></li>
+<li><span class="entry-number">29</span><span class="entry-content"><span class="entry-title">The Deputy</span><span class="entry-meta">Submitter Paul Corricelli · United States</span></span></li>
+<li><span class="entry-number">30</span><span class="entry-content"><span class="entry-title">Red in the Wood (2026)</span><span class="entry-meta">Submitter Gerd Witt · Germany</span></span></li>
+<li><span class="entry-number">31</span><span class="entry-content"><span class="entry-title">Whispers of Montana</span><span class="entry-meta">Writer Michelle Lynn Taubman</span></span></li>
+<li><span class="entry-number">32</span><span class="entry-content"><span class="entry-title">A STORY OF WRATH</span><span class="entry-meta">Writer Theo Leipert</span></span></li>
+<li><span class="entry-number">33</span><span class="entry-content"><span class="entry-title">BAYAZID</span><span class="entry-meta">Writer Zanyar Farhadi · Canada</span></span></li>
+<li><span class="entry-number">34</span><span class="entry-content"><span class="entry-title">The Way Back When</span><span class="entry-meta">Writer Charles Antony Sliney · United Kingdom</span></span></li>
+<li><span class="entry-number">35</span><span class="entry-content"><span class="entry-title">Tomorrows Shadow</span><span class="entry-meta">Writer Charles Antony Sliney · United Kingdom</span></span></li>
+<li><span class="entry-number">36</span><span class="entry-content"><span class="entry-title">MORDECHAI AND KLAUS</span><span class="entry-meta">Writer Rosalyn Rosen · United States</span></span></li>
+<li><span class="entry-number">37</span><span class="entry-content"><span class="entry-title">Pirandello&#x27;s Wife (Screenplay)</span><span class="entry-meta">Submitter Lynn Elliott · United States</span></span></li>
+<li><span class="entry-number">38</span><span class="entry-content"><span class="entry-title">LEDA</span><span class="entry-meta">Writer Sergio Mario Illuminato · Italy</span></span></li>
+<li><span class="entry-number">39</span><span class="entry-content"><span class="entry-title">Nicoletta</span><span class="entry-meta">Writer Marco Mastrocola</span></span></li>
+</ol></section>
+<section class="selection-category"><h3>Best Short Screenplay</h3><div class="category-it">Miglior sceneggiatura — cortometraggio</div><ol class="selection-list">
+<li><span class="entry-number">01</span><span class="entry-content"><span class="entry-title">Bagel Dog</span><span class="entry-meta">Submitter Tracy Swanson · United States</span></span></li>
+<li><span class="entry-number">02</span><span class="entry-content"><span class="entry-title">THE GRIEF</span><span class="entry-meta">Writer Ebrar Bilister · Türkiye</span></span></li>
+<li><span class="entry-number">03</span><span class="entry-content"><span class="entry-title">A SHORT MOMENT</span><span class="entry-meta">Writer Ebrar Bilister · Türkiye</span></span></li>
+<li><span class="entry-number">04</span><span class="entry-content"><span class="entry-title">Return to the Origin</span><span class="entry-meta">Writer Ebrar Bilister · Türkiye</span></span></li>
+<li><span class="entry-number">05</span><span class="entry-content"><span class="entry-title">Little Pumpkin</span><span class="entry-meta">Writer Alan Walsh · Ireland</span></span></li>
+<li><span class="entry-number">06</span><span class="entry-content"><span class="entry-title">Window to his Soul</span><span class="entry-meta">Writer Alan Walsh · Ireland</span></span></li>
+<li><span class="entry-number">07</span><span class="entry-content"><span class="entry-title">IT’S BECAUSE I’M A PISCES</span><span class="entry-meta">Writer Rick Xavier · Ireland</span></span></li>
+<li><span class="entry-number">08</span><span class="entry-content"><span class="entry-title">Santiago Short Film</span><span class="entry-meta">Submitter Kerri Hill · Australia</span></span></li>
+<li><span class="entry-number">09</span><span class="entry-content"><span class="entry-title">Lyra-4</span><span class="entry-meta">Writer Geoffrey Gould · United States</span></span></li>
+<li><span class="entry-number">10</span><span class="entry-content"><span class="entry-title">To be her</span><span class="entry-meta">Writer Lana Mai George · United Kingdom</span></span></li>
+<li><span class="entry-number">11</span><span class="entry-content"><span class="entry-title">The Eerie Corridor</span><span class="entry-meta">Writer Bogdan Nicolae Groza</span></span></li>
+<li><span class="entry-number">12</span><span class="entry-content"><span class="entry-title">White Rabbit</span><span class="entry-meta">Writer Leo Saint Thomas · France</span></span></li>
+<li><span class="entry-number">13</span><span class="entry-content"><span class="entry-title">@SH3-WOLF</span><span class="entry-meta">Writers Lucas de Souza Detoni, Carla Teixeira de Freitas · Brazil</span></span></li>
+<li><span class="entry-number">14</span><span class="entry-content"><span class="entry-title">FORTY</span><span class="entry-meta">Writer Elijah N Hawston · United Kingdom</span></span></li>
+</ol></section>
+<section class="selection-category"><h3>Best TV / Series Pilot</h3><div class="category-it">Miglior sceneggiatura — episodio pilota TV / serie</div><ol class="selection-list">
+<li><span class="entry-number">01</span><span class="entry-content"><span class="entry-title">Whispers of revenge TV pilot series</span><span class="entry-meta">Writer Sharmayne Delaney</span></span></li>
+<li><span class="entry-number">02</span><span class="entry-content"><span class="entry-title">Tell Me About It</span><span class="entry-meta">Writer Jack Maxwell · United States</span></span></li>
+<li><span class="entry-number">03</span><span class="entry-content"><span class="entry-title">Seer</span><span class="entry-meta">Writer Ashland Menshouse · United States</span></span></li>
+<li><span class="entry-number">04</span><span class="entry-content"><span class="entry-title">The Table Tilters (CINEMA VERSION)</span><span class="entry-meta">Writer Sigurjon Helgi Kristjansson · United Kingdom</span></span></li>
+<li><span class="entry-number">05</span><span class="entry-content"><span class="entry-title">Ettie VS The World</span><span class="entry-meta">Writer Charles Antony Sliney · United Kingdom</span></span></li>
+<li><span class="entry-number">06</span><span class="entry-content"><span class="entry-title">BFs</span><span class="entry-meta">Writer Charles Antony Sliney · United Kingdom</span></span></li>
+<li><span class="entry-number">07</span><span class="entry-content"><span class="entry-title">ECHO</span><span class="entry-meta">Writer Jay Oellrich · Germany</span></span></li>
+</ol></section>
+<section class="selection-category"><h3>Best Adapted Screenplay</h3><div class="category-it">Miglior sceneggiatura non originale</div><ol class="selection-list">
+<li><span class="entry-number">01</span><span class="entry-content"><span class="entry-title">Secret of the Fairy Warriors</span><span class="entry-meta">Writer Gina Vallance · United States</span></span></li>
+<li><span class="entry-number">02</span><span class="entry-content"><span class="entry-title">Gunther&#x27;s Cavern</span><span class="entry-meta">Writer Edward Etzkorn</span></span></li>
+<li><span class="entry-number">03</span><span class="entry-content"><span class="entry-title">Leonardo&#x27;s secret manuscript</span><span class="entry-meta">Writer Cecilia Simona Domenica Rossi · Italy</span></span></li>
+<li><span class="entry-number">04</span><span class="entry-content"><span class="entry-title">Shaw Vengeance</span><span class="entry-meta">Writer Isaac David Jeffrey · Australia</span></span></li>
+</ol></section>
+</article>
+<article class="card winners-card"><div class="kicker" data-lang="en">Winners</div><div class="kicker" data-lang="it">Vincitori</div>
+<h3 data-lang="en">Awards &amp; Special Mentions</h3><h3 data-lang="it">Premi e menzioni speciali</h3>
+<span class="wip">Work in Progress</span>
+<p data-lang="en">One Winner and one Special Mention for each category.</p><p data-lang="it">Un vincitore e una menzione speciale per ciascuna categoria.</p>
+<div class="award-results">
+<div><strong>Best Feature Screenplay</strong><p>Winner: [Name — Title]</p><p>Special Mention: [Name — Title]</p></div>
+<div><strong>Best Short Screenplay</strong><p>Winner: [Name — Title]</p><p>Special Mention: [Name — Title]</p></div>
+<div><strong>Best TV / Series Pilot</strong><p>Winner: [Name — Title]</p><p>Special Mention: [Name — Title]</p></div>
+<div><strong>Best Adapted Screenplay</strong><p>Winner: [Name — Title]</p><p>Special Mention: [Name — Title]</p></div>
+</div>
+</article></div>
+</div></section>
+
+<section class="section" id="jury"><div class="wrap">
+<div class="section-head"><div class="kicker" data-lang="en">The jury</div><div class="kicker" data-lang="it">La giuria</div>
+<h2 data-lang="en">Meet our Jury</h2><h2 data-lang="it">La nostra giuria</h2>
+<p data-lang="en">Industry professionals bringing their experience and perspective to the first edition.</p><p data-lang="it">Professionisti del settore che mettono esperienza e sensibilità al servizio della prima edizione.</p></div>
+<div class="grid jury-grid">
+<article class="card"><div class="num">PRESIDENT OF THE JURY</div><h3>Craig Peritz</h3><p>American Screenwriter &amp; Director</p><p class="translation" data-lang="it">Sceneggiatore e regista americano</p></article>
+<article class="card"><div class="num">JURY MEMBER</div><h3>Demetrio Falvi</h3><p>Italian Screenwriter &amp; Director</p><p class="translation" data-lang="it">Sceneggiatore e regista italiano</p></article>
+<article class="card"><div class="num">JURY MEMBER</div><h3>Mathew Stage Miller</h3><p>American Distributor &amp; Producer</p><p class="translation" data-lang="it">Distributore e produttore americano</p></article>
+</div></div></section>
+
+<section class="section" id="contact"><div class="wrap">
+<div class="section-head"><div class="kicker" data-lang="en">Stay connected</div><div class="kicker" data-lang="it">Resta in contatto</div>
+<h2 data-lang="en">Contact Us</h2><h2 data-lang="it">Contattaci</h2>
+<p data-lang="en">For information and enquiries, get in touch with The World Script Awards.</p><p data-lang="it">Per informazioni e richieste, contatta The World Script Awards.</p>
+<a class="button fill" href="mailto:theworldscriptawards@libero.it">theworldscriptawards@libero.it</a>
+<div class="social-link"><a class="button" href="https://www.instagram.com/the_world_script_awards/" target="_blank" rel="noopener"><span data-lang="en">Follow us on Instagram</span><span data-lang="it">Seguici su Instagram</span> ↗</a></div>
+</div></div></section>
 
 <section class="cta" id="submit"><div class="wrap">
 <div class="kicker" data-lang="en">Your story starts here</div><div class="kicker" data-lang="it">La tua storia comincia qui</div>
 <h2 data-lang="en">Have a story worth telling?</h2><h2 data-lang="it">Hai una storia che merita di essere raccontata?</h2>
 <p class="intro" data-lang="en">Bring your screenplay to the world. Discover the competition and submission details on our FilmFreeway page.</p><p class="intro" data-lang="it">Porta la tua sceneggiatura nel mondo. Scopri il concorso e le modalità di iscrizione sulla nostra pagina FilmFreeway.</p>
-<a class="button fill" href="https://filmfreeway.com/" target="_blank" rel="noopener"><span data-lang="en">Submit your script</span><span data-lang="it">Iscrivi la tua sceneggiatura</span></a>
+<a class="button fill" href="https://filmfreeway.com/THEWORLDSCRIPTAWARDS" target="_blank" rel="noopener"><span data-lang="en">Submit your script</span><span data-lang="it">Iscrivi la tua sceneggiatura</span></a>
 </div></section>
 </main>
-<footer class="footer"><div class="wrap footer-row"><div>© <span id="year"></span> THE WORLD SCRIPT AWARDS</div><div data-lang="en">Celebrating the art of storytelling.</div><div data-lang="it">Celebriamo l'arte di raccontare storie.</div><div><a href="#home" class="gold">BACK TO TOP ↑</a></div></div></footer>
+<footer class="footer"><div class="wrap footer-row"><div>© <span id="year"></span> THE WORLD SCRIPT AWARDS</div><div data-lang="en">Celebrating the art of storytelling.</div><div data-lang="it">Celebriamo l'arte di raccontare storie.</div><div><a href="https://www.instagram.com/the_world_script_awards/" target="_blank" rel="noopener" class="gold">INSTAGRAM ↗</a></div><div><a href="mailto:theworldscriptawards@libero.it" class="gold">CONTACT US</a></div><div><a href="#home" class="gold">BACK TO TOP ↑</a></div></div></footer>
 <script>
 function setLang(lang){document.body.classList.toggle('italian',lang==='it');document.documentElement.lang=lang;document.getElementById('enBtn').classList.toggle('active',lang==='en');document.getElementById('itBtn').classList.toggle('active',lang==='it');}
 document.getElementById('year').textContent=new Date().getFullYear();
